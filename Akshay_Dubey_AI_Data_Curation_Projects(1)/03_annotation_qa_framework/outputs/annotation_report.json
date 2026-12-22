@@ -1,0 +1,27 @@
+{
+  "annotation_rows": 9,
+  "label_distribution": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 1
+  },
+  "empty_text_count": 1,
+  "invalid_label_count": 0,
+  "items_with_annotator_disagreement": 1,
+  "disagreements": [
+    {
+      "item_id": "2",
+      "labels": [
+        "negative",
+        "neutral"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "line": 10,
+      "issue": "empty_text"
+    }
+  ],
+  "note": "Agreement is reported as disagreement cases; this is not a statistical inter-annotator agreement coefficient."
+}

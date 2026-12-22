@@ -1,0 +1,3 @@
+{"id": "r1", "source": "sample_a", "text": "large language models learn patterns from carefully curated text datasets. high quality data improves training.", "sha256": "6870603f6c33f30a87a18d1a192e799a4b8ae8d643610e13c082daf0579cdf12", "char_count": 111}
+{"id": "r3", "source": "sample_c", "text": "data curation includes cleaning, filtering, deduplication, and validation before model training.", "sha256": "0419cde76790c36dfcd52d3cd8584a05c59250cc543ee32b737deb57003533ad", "char_count": 96}
+{"id": "r5", "source": "sample_e", "text": "python can help create reproducible dataset preparation pipelines for machine learning.", "sha256": "ec10d7f6244445ef762e572ba9a60192c043e3e3e8fa074ca4def05b0083f68b", "char_count": 87}

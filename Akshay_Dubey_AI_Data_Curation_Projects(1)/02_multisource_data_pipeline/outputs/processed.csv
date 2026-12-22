@@ -1,0 +1,3 @@
+source,record_id,title,body
+public_api_demo,a1,Introduction to data pipelines,"A data pipeline collects, validates, transforms, and stores data."
+public_api_demo,a2,Python for data processing,Python supports repeatable data ingestion and transformation tasks.

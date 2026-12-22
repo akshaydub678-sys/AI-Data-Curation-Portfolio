@@ -1,0 +1,19 @@
+{
+  "input_records": 4,
+  "valid_records": 2,
+  "rejected_records": 2,
+  "issues": {
+    "missing_required_field": 1,
+    "duplicate": 1
+  },
+  "rejected": [
+    {
+      "row": 3,
+      "reason": "missing:title"
+    },
+    {
+      "row": 4,
+      "reason": "duplicate_source_record_id"
+    }
+  ]
+}

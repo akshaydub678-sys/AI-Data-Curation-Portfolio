@@ -1,0 +1,5 @@
+{"id":"r1","source":"sample_a","text":"Large language models learn patterns from carefully curated text datasets. High quality data improves training."}
+{"id":"r2","source":"sample_b","text":"Large language models learn patterns from carefully curated text datasets. High quality data improves training."}
+{"id":"r3","source":"sample_c","text":"Data curation includes cleaning, filtering, deduplication, and validation before model training."}
+{"id":"r4","source":"sample_d","text":"   "}
+{"id":"r5","source":"sample_e","text":"Python can help create reproducible dataset preparation pipelines for machine learning."}

@@ -1,0 +1,10 @@
+item_id,text,annotator,label
+1,"The support team resolved my issue quickly.",ann_a,positive
+1,"The support team resolved my issue quickly.",ann_b,positive
+2,"The app crashes whenever I open settings.",ann_a,negative
+2,"The app crashes whenever I open settings.",ann_b,neutral
+3,"Delivery arrived later than expected.",ann_a,negative
+3,"Delivery arrived later than expected.",ann_b,negative
+4,"The interface is simple and clear.",ann_a,positive
+4,"The interface is simple and clear.",ann_b,positive
+5,"",ann_a,positive

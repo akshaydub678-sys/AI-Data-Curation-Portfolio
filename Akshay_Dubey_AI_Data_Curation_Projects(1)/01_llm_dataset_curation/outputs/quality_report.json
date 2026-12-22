@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "input_records": 5,
+    "retained_records": 3,
+    "rejected_records": 2,
+    "rejection_reasons": {
+      "exact_duplicate": 1,
+      "too_short_or_empty": 1
+    },
+    "retention_rate": 0.6
+  },
+  "rejected": [
+    {
+      "line": 2,
+      "reason": "exact_duplicate"
+    },
+    {
+      "line": 4,
+      "reason": "too_short_or_empty"
+    }
+  ]
+}
