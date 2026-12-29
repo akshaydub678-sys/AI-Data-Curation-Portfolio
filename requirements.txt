@@ -1,0 +1,6 @@
+datasets>=2.20.0
+datasketch>=1.6.5
+pyarrow>=15.0.0
+scikit-learn>=1.4.0
+soundfile>=0.12.1
+numpy>=1.26.0
